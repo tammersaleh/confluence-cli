@@ -9,7 +9,7 @@ philosophy, error model, auth handling, GitHub automation, Homebrew tap
 distribution, agent-skill distribution, and development process.
 
 The reference is `~/src/github.com/tammersaleh/slack-cli`. Read its `SPEC.md`,
-`CLAUDE.md`, `cmd/root.go`, `internal/output`, `internal/auth`,
+`AGENTS.md`, `cmd/root.go`, `internal/output`, `internal/auth`,
 `internal/resolve`, `.goreleaser.yml`, `.github/workflows/*`,
 `skills/slack-cli/SKILL.md` before implementing any phase.
 
@@ -250,7 +250,7 @@ format and validation model before writing command code.
 - `.githooks/pre-push` → `mise run check`; `.mise.toml` `setup-hooks` task.
 - `skills/confluence-cli/SKILL.md` with `allowed-tools: Bash(confluence *)`,
   installed via `skills add tammersaleh/confluence-cli -g`.
-- Rewrite `README.md` and `CLAUDE.md` for the new scope, workflow, and release
+- Rewrite `README.md` and `AGENTS.md` for the new scope, workflow, and release
   discipline (conventional commits drive releases).
 
 ## Phase 0 status and review follow-ups (do in Phase 1)

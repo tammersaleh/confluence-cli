@@ -255,7 +255,7 @@ Learnings from the build worth keeping.
 
 ### Todo directory
 
-`todo/` is untracked by design (work orders for future sessions). Deleting a resolved todo is a plain `rm`, not a commit. When several features merge at once, the docs files (SPEC.md, README.md, CLAUDE.md, SKILL.md) conflict in their command inventories; resolve by keeping both insertions.
+`todo/` is untracked by design (work orders for future sessions). Deleting a resolved todo is a plain `rm`, not a commit. When several features merge at once, the docs files (SPEC.md, README.md, AGENTS.md, SKILL.md) conflict in their command inventories; resolve by keeping both insertions.
 
 ### Pushing
 
